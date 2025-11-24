@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Register a Student</h2>
+    <form id="regform" onsubmit="event.preventDefault(); registerStudent();">
+        <input type="text" id="name" placeholder="Student Name" required>
+        <select id="course" required>
+            <option value="">Select Course</option>
+            <option value="Coding">Coding</option>
+            <option value="Math">Math</option>
+            <option value="Science">Science</option>
+        </select>
+        <button type="submit">Register</button>
+        <ul id="studentList"></ul>
+    </form>"
+    <script src="script.js"></script>
+</body>
+</html>
